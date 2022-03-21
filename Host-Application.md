@@ -20,7 +20,7 @@ The port number must match to the port specifiied in module package's ```craco.c
     ...
 }
 ```
-![Configure Remote Module](/img/frontend-dev/remote-host-config-2.png)
+![Configure Remote Module](https://github.com/shiksha-platform/shiksha-platform.github.io/blob/main/static/img/frontend-dev/remote-host-config-2.png)
 
 * Add module entry in application's ```modulefederation.config.js```
 module name must match with that mentioned in module's modulefederation.config.js
@@ -37,7 +37,7 @@ module.exports = {
   ...
 }
 ```
-![Configure Remote Module](/img/frontend-dev/remote-host-config-1.png)
+![Configure Remote Module](https://github.com/shiksha-platform/shiksha-platform.github.io/blob/main/static/img/frontend-dev/remote-host-config-1.png)
 
 * Load remote component and add route for the component
 ```
