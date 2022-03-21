@@ -22,7 +22,7 @@ npm i lerna -g
 npm i yarn -g
 ```
 * Fork the repository
-![Fork Repo](/img/fork.png)
+![Fork](https://github.com/shiksha-platform/shiksha-platform.github.io/blob/main/static/img/fork.png)
 
 * Clone git repository 
 ```
