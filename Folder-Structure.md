@@ -9,7 +9,7 @@ Below is the folder structure for front end application
 ...
 
 ```
-![Folder Structure](/img/frontend-dev/folder-1.png)
+![Folder Structure](https://github.com/shiksha-platform/shiksha-platform.github.io/blob/main/static/img/frontend-dev/folder-1.png)
 
 ## Module Folder Structure
 
